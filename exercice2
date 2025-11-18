@@ -1,0 +1,8 @@
+secondes = int(input("Entrez une durée en secondes : "))
+
+heures = secondes // 3600                # 1 heure = 3600 secondes
+reste = secondes % 3600
+minutes = reste // 60                    # 1 minute = 60 secondes
+secondes_restantes = reste % 60
+
+print(f"{heures} heure(s), {minutes} minute(s), {secondes_restantes} seconde(s)")
